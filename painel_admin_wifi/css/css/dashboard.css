@@ -1,0 +1,132 @@
+/* Título do dashboard */
+
+.dashboard-title{
+font-size:24px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+
+/* Área dos cards */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+
+/* Card de estatísticas */
+
+.card{
+background:white;
+border-radius:10px;
+padding:20px;
+width:220px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.2s;
+}
+
+.card:hover{
+transform:translateY(-3px);
+}
+
+
+/* Título do card */
+
+.card h3{
+font-size:16px;
+color:#555;
+margin-bottom:10px;
+}
+
+
+/* Número principal */
+
+.card p{
+font-size:28px;
+font-weight:bold;
+color:#2c3e50;
+}
+
+
+/* Área de gráficos */
+
+.chart-area{
+background:white;
+margin-top:30px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+
+/* Tabela de atividade recente */
+
+.recent-table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.recent-table th{
+background:#f1f1f1;
+padding:10px;
+text-align:left;
+}
+
+.recent-table td{
+padding:10px;
+border-bottom:1px solid #eee;
+}
+
+
+/* Status online */
+
+.status-online{
+color:green;
+font-weight:bold;
+}
+
+
+/* Status offline */
+
+.status-offline{
+color:red;
+font-weight:bold;
+}
+
+.dashboard-title{
+margin-bottom:25px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+width:220px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.2s;
+}
+
+.card:hover{
+transform:translateY(-4px);
+}
+
+.card h3{
+font-size:16px;
+color:#555;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:30px;
+font-weight:bold;
+color:#2c3e50;
+}

@@ -1,0 +1,7 @@
+@app.route("/usuarios")
+def usuarios():
+
+    return jsonify([
+        {"nome":"João","telefone":"99999","data":"01/01"},
+        {"nome":"Maria","telefone":"88888","data":"02/01"}
+    ])

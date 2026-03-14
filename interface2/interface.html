@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conecte-se ao Wi-Fi</title>
+
+<style>
+body {
+  background: #eaf2ff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  padding-top: 100px;
+}
+
+.box {
+  background: #ffffff;
+  color: #0a2a5e;
+  padding: 25px;
+  width: 90%;
+  max-width: 320px;
+  margin: 0 auto; 
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #cbd6ee;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1e90ff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #187bcd;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+/* LOADING */
+.spinner {
+  margin-top: 15px;
+  display: none;
+}
+
+.loader {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #1e90ff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  margin: 0 auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: bold;
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="box">
+    <h2>Conecte-se</h2>
+
+    <input type="text" id="nome" placeholder="Nome" required>
+    <input type="text" id="telefone" placeholder="Telefone" required>
+
+    <button onclick="confirmar()">Confirmar</button> 
+
+    <div class="spinner" id="spinner">
+      <div class="loader"></div>
+      <p>Verificando dados...</p>
+    </div>
+
+    <div class="message" id="message"></div>
+
+  </div>
+</div>
+
+<script>
+function confirmar() {
+
+  let nome = document.getElementById("nome").value;
+  let telefone = document.getElementById("telefone").value;
+
+  if(nome === "" || telefone === ""){
+    alert("Preencha todos os campos!");  // Alerta para preencher todos os espacos
+    return;
+  }
+
+  // Mostrar loading
+  document.getElementById("spinner").style.display = "block";
+  document.getElementById("message").style.display = "none";
+
+  // Simulação de chamada de API
+  setTimeout(() => {
+
+    document.getElementById("spinner").style.display = "none";
+
+    // Simulação de validação simples
+    if(telefone.length >= 10){
+      
+      document.getElementById("message").style.display = "block";
+      document.getElementById("message").style.color = "green";
+      document.getElementById("message").innerText = "Número confirmado! Acesso liberado.";
+
+      // Aqui você pode redirecionar para liberar Wi-Fi
+      // window.location.href = "liberar.php";
+
+    } else {
+
+      document.getElementById("message").style.display = "block";
+      document.getElementById("message").style.color = "red";
+      document.getElementById("message").innerText = "Número inválido. Verifique e tente novamente.";
+
+    }
+
+  }, 2500); // 2.5 segundos simulando API
+}
+</script>
+
+</body>
+</html>

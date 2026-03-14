@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro para Acesso ao Wi‑Fi</title>
+
+<style>
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#eef2f7;
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.container{
+  background:white;
+  width:420px;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+h1{
+  text-align:center;
+  font-size:22px;
+  margin-bottom:20px;
+}
+
+p{
+  text-align:center;
+  font-size:14px;
+  color:#555;
+  margin-bottom:25px;
+}
+
+label{
+  font-weight:bold;
+  font-size:13px;
+}
+
+input, select{
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  margin-bottom:15px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.checkbox{
+  display:flex;
+  gap:8px;
+  font-size:12px;
+  margin-bottom:18px;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  background:#2563eb;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Cadastro para acessar o Wi‑Fi</h1>
+<p>Preencha suas informações para liberar o acesso à internet.</p>
+
+<form id="cadastroForm">
+
+<label>Nome completo</label>
+<input id="nome" type="text" placeholder="Digite seu nome" required>
+
+<label>Email</label>
+<input id="email" type="email" placeholder="Digite seu email" required>
+
+<label>Telefone</label>
+<input id="telefone" type="tel" placeholder="(99) 99999‑9999" required>
+
+<label>Idade</label>
+<input id="idade" type="number" placeholder="Digite sua idade">
+
+<label>Cidade</label>
+<input id="cidade" type="text" placeholder="Digite sua cidade">
+
+<label>Interesse principal</label>
+<select id="interesse">
+<option value="">Selecione</option>
+<option>Produtos</option>
+<option>Serviços</option>
+<option>Promoções</option>
+</select>
+
+<div class="checkbox">
+<input type="checkbox" required>
+<span>Aceito o uso dos meus dados conforme a LGPD</span>
+</div>
+
+<button type="submit">Liberar Internet</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
